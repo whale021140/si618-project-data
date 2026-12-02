@@ -1,0 +1,215 @@
+event_id,release_family,release_date,event_models,model_count
+claude_20230314,Claude,2023-03-14,Claude,1
+claude_20230418,Claude,2023-04-18,Claude 1.3,1
+claude_20230711,Claude,2023-07-11,Claude 2,1
+claude_20230809,Claude,2023-08-09,Claude Instant,1
+claude_20231121,Claude,2023-11-21,Claude 2.1,1
+claude_20240304,Claude,2024-03-04,Claude 3 Haiku | Claude 3 Sonnet | Claude 3 Opus,3
+claude_20240620,Claude,2024-06-20,Claude 3.5 Sonnet,1
+claude_20241022,Claude,2024-10-22,Claude 3.5 Haiku,1
+claude_20250224,Claude,2025-02-24,Claude 3.7 Sonnet,1
+claude_20250522,Claude,2025-05-22,Claude Opus 4 | Claude Sonnet 4,2
+claude_20250805,Claude,2025-08-05,Claude Opus 4.1,1
+claude_20250929,Claude,2025-09-29,Claude Sonnet 4.5,1
+claude_20251015,Claude,2025-10-15,Claude Haiku 4.5,1
+claude_20251124,Claude,2025-11-24,Claude Opus 4.5,1
+claude_20260205,Claude,2026-02-05,Claude Opus 4.6,1
+claude_20260217,Claude,2026-02-17,Claude Sonnet 4.6,1
+claude_20260407,Claude,2026-04-07,Claude Mythos Preview,1
+claude_20260416,Claude,2026-04-16,Claude Opus 4.7,1
+claude_20260528,Claude,2026-05-28,Claude Opus 4.8,1
+claude_20260609,Claude,2026-06-09,Claude Fable 5,1
+claude_20260630,Claude,2026-06-30,Claude Sonnet 5,1
+claude_20260724,Claude,2026-07-24,Claude Opus 5,1
+claude_20260901,Claude,2026-09-01,Claude Fable 5.1,1
+claude_20260922,Claude,2026-09-22,Claude Opus 5.5,1
+claude_20260928,Claude,2026-09-28,Claude Sonnet 5.5,1
+deepseek_20240105,DeepSeek,2024-01-05,DeepSeek LLM 67B | DeepSeek LLM 7B,2
+deepseek_20240111,DeepSeek,2024-01-11,DeepSeekMoE-16B,1
+deepseek_20240507,DeepSeek,2024-05-07,DeepSeek-V2 (MoE-236B),1
+deepseek_20240906,DeepSeek,2024-09-06,DeepSeek-V2.5,1
+deepseek_20241120,DeepSeek,2024-11-20,DeepSeek-R1-Lite-Preview,1
+deepseek_20241224,DeepSeek,2024-12-24,DeepSeek-V3,1
+deepseek_20250120,DeepSeek,2025-01-20,DeepSeek-R1,1
+deepseek_20250324,DeepSeek,2025-03-24,DeepSeek-V3 (Mar 2025),1
+deepseek_20250528,DeepSeek,2025-05-28,DeepSeek-R1 (May 2025),1
+deepseek_20250821,DeepSeek,2025-08-21,DeepSeek-V3.1,1
+deepseek_20250922,DeepSeek,2025-09-22,DeepSeek-V3.1-Terminus,1
+deepseek_20250929,DeepSeek,2025-09-29,DeepSeek-V3.2-Exp,1
+deepseek_20251201,DeepSeek,2025-12-01,DeepSeek-V3.2,1
+deepseek_20260424,DeepSeek,2026-04-24,DeepSeek-V4-Pro | DeepSeek-V4-Flash,2
+deepseek_20260731,DeepSeek,2026-07-31,DeepSeek V4 Flash 0731,1
+deepseek_20260909,DeepSeek,2026-09-09,DeepSeek V4.1 Flash,1
+gemini_20231206,Gemini,2023-12-06,Gemini 1.0 Ultra | Gemini 1.0 Pro,2
+gemini_20231219,Gemini,2023-12-19,Gemini Nano-1,1
+gemini_20240215,Gemini,2024-02-15,Gemini 1.5 Pro | Gemini 1.0 Pro Vision,2
+gemini_20240510,Gemini,2024-05-10,Gemini 1.5 Flash | Gemini 1.5 Flash 8B,2
+gemini_20241115,Gemini,2024-11-15,Gemini-Exp-1114,1
+gemini_20241211,Gemini,2024-12-11,Gemini 2.0 Flash | Gemini 2.0 Pro,2
+gemini_20241219,Gemini,2024-12-19,Gemini 2.0 Flash Thinking,1
+gemini_20250205,Gemini,2025-02-05,Gemini 2.0 Flash-Lite,1
+gemini_20250325,Gemini,2025-03-25,Gemini 2.5 Pro (Mar 2025),1
+gemini_20250417,Gemini,2025-04-17,Gemini 2.5 Flash,1
+gemini_20250506,Gemini,2025-05-06,Gemini 2.5 Pro (May 2025),1
+gemini_20250605,Gemini,2025-06-05,Gemini 2.5 Pro (Jun 2025),1
+gemini_20250615,Gemini,2025-06-15,Gemini 2.5 Flash-Lite,1
+gemini_20250801,Gemini,2025-08-01,Gemini 2.5 Deep Think,1
+gemini_20250925,Gemini,2025-09-25,Gemini Robotics-ER 1.5,1
+gemini_20251007,Gemini,2025-10-07,Gemini 2.5 Computer Use,1
+gemini_20251118,Gemini,2025-11-18,Gemini 3 Pro | Gemini 3 Deep Think,2
+gemini_20251217,Gemini,2025-12-17,Gemini 3 Flash,1
+gemini_20260219,Gemini,2026-02-19,Gemini 3.1 Pro,1
+gemini_20260303,Gemini,2026-03-03,Gemini 3.1 Flash-Lite | Gemini 3.0 Flash-lite,2
+gemini_20260414,Gemini,2026-04-14,Gemini Robotics-ER 1.6,1
+gemini_20260519,Gemini,2026-05-19,Gemini 3.5 Flash,1
+gemini_20260721,Gemini,2026-07-21,Gemini 3.6 Flash | Gemini 3.5 Flash-Lite,2
+gemini_20260813,Gemini,2026-08-13,Gemini 3.7 Flash,1
+gemini_20260902,Gemini,2026-09-02,Gemini 3.8 Flash,1
+gemini_20260930,Gemini,2026-09-30,Gemini 4 Argon,1
+gemma_20240221,Gemma,2024-02-21,Gemma 7B | Gemma 2B,2
+gemma_20240224,Gemma,2024-02-24,Gemma 1.1 7B Instruct,1
+gemma_20240624,Gemma,2024-06-24,Gemma 2 9B | Gemma 2 27B | Gemma 2 2B,3
+gemma_20250312,Gemma,2025-03-12,Gemma 3 27B | Gemma 3 12B | Gemma 3 4B | Gemma 3 1B,4
+gemma_20250418,Gemma,2025-04-18,Gemma 3 QAT 4B | Gemma 3 QAT 1B | Gemma 3 QAT 12B | Gemma 3 QAT 27B,4
+gemma_20250520,Gemma,2025-05-20,Gemma 3n,1
+gemma_20250814,Gemma,2025-08-14,Gemma 3 270M,1
+gemma_20260402,Gemma,2026-04-02,Gemma 4 31B IT | Gemma 4 26B A4B,2
+gemma_20260603,Gemma,2026-06-03,Gemma 4 12B,1
+glm_20240117,GLM,2024-01-17,GLM-4 (0116) | GLM-4,2
+glm_20240520,GLM,2024-05-20,GLM-4 (0520),1
+glm_20240618,GLM,2024-06-18,GLM-4V-9B,1
+glm_20240829,GLM,2024-08-29,GLM-4-Plus,1
+glm_20250414,GLM,2025-04-14,GLM-4-32B-0414,1
+glm_20250728,GLM,2025-07-28,GLM-4.5 | GLM-4.5-Air,2
+glm_20250815,GLM,2025-08-15,GLM-4.5V | GLM-4.1V-Thinking,2
+glm_20250930,GLM,2025-09-30,GLM-4.6,1
+glm_20251222,GLM,2025-12-22,GLM-4.7,1
+glm_20260119,GLM,2026-01-19,GLM 4.7 Flash,1
+glm_20260212,GLM,2026-02-12,GLM-5,1
+glm_20260407,GLM,2026-04-07,GLM-5.1,1
+glm_20260616,GLM,2026-06-16,GLM-5.2,1
+glm_20260814,GLM,2026-08-14,GLM-5.3,1
+glm_20260820,GLM,2026-08-20,GLM-5.3-Flash,1
+gpt_20230314,GPT,2023-03-14,GPT-4 (Mar 2023),1
+gpt_20230613,GPT,2023-06-13,GPT-4 (Jun 2023) | GPT-3.5 Turbo,2
+gpt_20230925,GPT,2023-09-25,GPT-4V,1
+gpt_20230928,GPT,2023-09-28,GPT-3.5 Turbo Instruct,1
+gpt_20231106,GPT,2023-11-06,GPT-4 Turbo (Nov 2023),1
+gpt_20240409,GPT,2024-04-09,GPT-4 Turbo (Apr 2024),1
+gpt_20240513,GPT,2024-05-13,GPT-4o,1
+gpt_20240718,GPT,2024-07-18,GPT-4o mini,1
+gpt_20240806,GPT,2024-08-06,GPT-4o (Aug 2024),1
+gpt_20240912,GPT,2024-09-12,o1-mini | o1-preview,2
+gpt_20241120,GPT,2024-11-20,GPT-4o (Nov 2024),1
+gpt_20241205,GPT,2024-12-05,o1,1
+gpt_20250129,GPT,2025-01-29,GPT-4o (Jan 2025),1
+gpt_20250131,GPT,2025-01-31,o3-mini,1
+gpt_20250227,GPT,2025-02-27,GPT-4.5,1
+gpt_20250319,GPT,2025-03-19,o1-pro,1
+gpt_20250327,GPT,2025-03-27,GPT-4o (Mar 2025),1
+gpt_20250414,GPT,2025-04-14,GPT-4.1 | GPT-4.1 mini | GPT-4.1 nano,3
+gpt_20250416,GPT,2025-04-16,o4-mini | o3,2
+gpt_20250610,GPT,2025-06-10,o3-pro,1
+gpt_20250805,GPT,2025-08-05,gpt-oss-120b | gpt-oss-20b,2
+gpt_20250807,GPT,2025-08-07,GPT-5 | GPT-5 mini | GPT-5 nano,3
+gpt_20251007,GPT,2025-10-07,GPT-5 Pro,1
+gpt_20251113,GPT,2025-11-13,GPT-5.1 | GPT-5.1 Instant,2
+gpt_20251211,GPT,2025-12-11,GPT-5.2 | GPT-5.2 Pro,2
+gpt_20260305,GPT,2026-03-05,GPT-5.4 | GPT-5.4 Pro,2
+gpt_20260317,GPT,2026-03-17,GPT-5.4 Mini | GPT-5.4 Nano,2
+gpt_20260414,GPT,2026-04-14,GPT-5.4-Cyber,1
+gpt_20260423,GPT,2026-04-23,GPT-5.5 Pro | GPT-5.5,2
+gpt_20260505,GPT,2026-05-05,GPT-5.5 Instant,1
+gpt_20260709,GPT,2026-07-09,GPT-5.6 Sol | GPT-5.6 Terra | GPT-5.6 Luna,3
+gpt_20260811,GPT,2026-08-11,GPT-5.6 Cyber,1
+gpt_20260903,GPT,2026-09-03,GPT-6 Astra,1
+gpt_20260922,GPT,2026-09-22,GPT-6 Sol | GPT-6 Luna,2
+gpt_20260929,GPT,2026-09-29,GPT-6.1 Sol,1
+grok_20231104,Grok,2023-11-04,Grok-1 | Grok-0,2
+grok_20240328,Grok,2024-03-28,Grok-1.5 | Grok-1.5V,2
+grok_20240813,Grok,2024-08-13,Grok-2 | Grok-2 mini,2
+grok_20250217,Grok,2025-02-17,Grok 3,1
+grok_20250219,Grok,2025-02-19,Grok-3 mini,1
+grok_20250709,Grok,2025-07-09,Grok 4,1
+grok_20250828,Grok,2025-08-28,Grok Code Fast 1,1
+grok_20250919,Grok,2025-09-19,Grok 4 Fast,1
+grok_20251117,Grok,2025-11-17,Grok 4.1,1
+grok_20251119,Grok,2025-11-19,Grok 4.1 Fast,1
+grok_20260217,Grok,2026-02-17,Grok 4.20,1
+grok_20260417,Grok,2026-04-17,Grok 4.3 Beta,1
+grok_20260529,Grok,2026-05-29,Grok Build 0.1,1
+grok_20260708,Grok,2026-07-08,Grok 4.5,1
+grok_20260812,Grok,2026-08-12,Grok 4.6,1
+grok_20260921,Grok,2026-09-21,Grok 4.7,1
+kimi_20240101,Kimi,2024-01-01,Kimi Explorer,1
+kimi_20250122,Kimi,2025-01-22,Kimi k1.5,1
+kimi_20250616,Kimi,2025-06-16,Kimi Dev 72b,1
+kimi_20250711,Kimi,2025-07-11,Kimi K2,1
+kimi_20251030,Kimi,2025-10-30,Kimi Linear,1
+kimi_20251106,Kimi,2025-11-06,Kimi K2 Thinking,1
+kimi_20260202,Kimi,2026-02-02,Kimi K2.5,1
+kimi_20260420,Kimi,2026-04-20,Kimi K2.6,1
+kimi_20260612,Kimi,2026-06-12,Kimi K2.7 Code,1
+kimi_20260716,Kimi,2026-07-16,Kimi K3,1
+llama_20230224,Llama,2023-02-24,LLaMA-13B | LLaMA-33B | LLaMA-65B | LLaMA-7B,4
+llama_20230718,Llama,2023-07-18,Llama 2-70B | Llama 2-7B | Llama 2-13B,3
+llama_20240418,Llama,2024-04-18,Llama 3-70B | Llama 3-8B,2
+llama_20240723,Llama,2024-07-23,Llama 3.1-405B | Llama 3.1-70B | Llama 3.1-8B,3
+llama_20240924,Llama,2024-09-24,Llama 3.2 11B | Llama 3.2 90B | Llama 3.2 1B | Llama 3.2 3B,4
+llama_20241206,Llama,2024-12-06,Llama 3.3 70B,1
+llama_20250405,Llama,2025-04-05,Llama 4 Scout | Llama 4 Maverick,2
+mistral_20231010,Mistral,2023-10-10,Mistral 7B,1
+mistral_20231211,Mistral,2023-12-11,Mixtral 8x7B | Mistral Medium,2
+mistral_20240226,Mistral,2024-02-26,Mistral Large,1
+mistral_20240417,Mistral,2024-04-17,Mixtral 8x22B,1
+mistral_20240718,Mistral,2024-07-18,Mistral NeMo,1
+mistral_20240724,Mistral,2024-07-24,Mistral Large 2,1
+mistral_20240917,Mistral,2024-09-17,Mistral Small v24.09,1
+mistral_20241016,Mistral,2024-10-16,Ministral 3B | Ministral 8B,2
+mistral_20241115,Mistral,2024-11-15,Mistral Large 2.1,1
+mistral_20250130,Mistral,2025-01-30,Mistral Small 3,1
+mistral_20250217,Mistral,2025-02-17,Mistral Saba,1
+mistral_20250317,Mistral,2025-03-17,Mistral Small 3.1,1
+mistral_20250507,Mistral,2025-05-07,Mistral Medium 3,1
+mistral_20250610,Mistral,2025-06-10,Magistral Medium 1.1 | Magistral Small 1.0,2
+mistral_20250615,Mistral,2025-06-15,Mistral Small 3.2,1
+mistral_20250724,Mistral,2025-07-24,Magistral Small 1.1,1
+mistral_20250812,Mistral,2025-08-12,Mistral Medium 3.1,1
+mistral_20250918,Mistral,2025-09-18,Magistral Small 1.2 | Magistral Medium 1.2,2
+mistral_20251202,Mistral,2025-12-02,Ministral 3 14B | Ministral 3 8B | Ministral 3 3B | Mistral Large 3,4
+mistral_20260316,Mistral,2026-03-16,Mistral Small 4,1
+mistral_20260429,Mistral,2026-04-29,Mistral Medium 3.5,1
+qwen_20230928,Qwen,2023-09-28,Qwen-14B | Qwen-7B,2
+qwen_20231130,Qwen,2023-11-30,Qwen-72B,1
+qwen_20240204,Qwen,2024-02-04,Qwen1.5-72B | Qwen1.5-7B | Qwen1.5-14B,3
+qwen_20240205,Qwen,2024-02-05,Qwen1.5-32B,1
+qwen_20240206,Qwen,2024-02-06,Qwen Plus | Qwen-Turbo,2
+qwen_20240425,Qwen,2024-04-25,Qwen1.5-110B,1
+qwen_20240607,Qwen,2024-06-07,Qwen2-72B | Qwen2-7B | Qwen2-57B-A14B | Qwen2-1.5B | Qwen2-0.5B,5
+qwen_20240917,Qwen,2024-09-17,Qwen2.5-32B,1
+qwen_20240919,Qwen,2024-09-19,Qwen2.5-72B | Qwen2.5 Instruct (7B) | Qwen2.5 Instruct (72B) | Qwen2.5-3B | Qwen2.5-7B | Qwen2.5-1.5B | Qwen2.5-14B | Qwen2.5 Instruct (32B),8
+qwen_20241115,Qwen,2024-11-15,Qwen2.5-Turbo,1
+qwen_20250128,Qwen,2025-01-28,Qwen2.5-Max,1
+qwen_20250306,Qwen,2025-03-06,QwQ-32B,1
+qwen_20250326,Qwen,2025-03-26,Qwen2.5-Omni 7B | Qwen2.5-Omni 3B,2
+qwen_20250408,Qwen,2025-04-08,QWQ-Plus,1
+qwen_20250429,Qwen,2025-04-29,Qwen3-235B-A22B | Qwen3-30B-A3B | Qwen3-32B | Qwen3-14B | Qwen3-8B | Qwen3-4B | Qwen3-1.7B | Qwen3-0.6B,8
+qwen_20250725,Qwen,2025-07-25,Qwen3-235B-A22B-Thinking (Jul 2025) | Qwen3-235B-A22B (Jul 2025),2
+qwen_20250729,Qwen,2025-07-29,Qwen3-30B-A3B (Jul 2025),1
+qwen_20250905,Qwen,2025-09-05,Qwen3-Max,1
+qwen_20250910,Qwen,2025-09-10,Qwen3-Next-80B-A3B,1
+qwen_20250922,Qwen,2025-09-22,Qwen3-Omni-30B-A3B,1
+qwen_20260125,Qwen,2026-01-25,Qwen3-Max-Thinking,1
+qwen_20260215,Qwen,2026-02-15,Qwen3.5 397B-A17B,1
+qwen_20260216,Qwen,2026-02-16,Qwen 3.5 Plus (hosted 397B-A17B),1
+qwen_20260224,Qwen,2026-02-24,Qwen3.5-122B-A10B | Qwen3.5-27B | Qwen3.5-9B | Qwen3.5-4B | Qwen3.5-2B | Qwen3.5-0.8B | Qwen3.5-35B-A3B,7
+qwen_20260225,Qwen,2026-02-25,Qwen 3.5 Flash (hosted 35B-A3B),1
+qwen_20260329,Qwen,2026-03-29,Qwen3.5-Omni-Plus | Qwen3.5-Omni-Flash,2
+qwen_20260401,Qwen,2026-04-01,Qwen 3.6 Plus,1
+qwen_20260422,Qwen,2026-04-22,Qwen3.6 27B,1
+qwen_20260519,Qwen,2026-05-19,Qwen3.7-Max,1
+qwen_20260603,Qwen,2026-06-03,Qwen3.7-Plus,1
+qwen_20260719,Qwen,2026-07-19,Qwen 3.8 Max,1
+qwen_20260727,Qwen,2026-07-27,Qwen3.7 Flash,1
+qwen_20260808,Qwen,2026-08-08,Qwen3.8-2.4T-A95B,1
+qwen_20260814,Qwen,2026-08-14,Qwen 3.8 27B,1
